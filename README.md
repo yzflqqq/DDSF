@@ -48,8 +48,7 @@ Official PyTorch implementation of **DDSF** (*Dual-Domain Semantic Filtering for
 2. [Models](#models)
 3. [Testing](#testing)
 4. [Results](#results)
-5. [Citation](#citation)
-6. [Acknowledgements](#acknowledgements)
+5. [Acknowledgements](#acknowledgements)
 
 ---
 
@@ -209,18 +208,6 @@ DDSF achieves competitive or state-of-the-art reconstruction accuracy across sta
 
 </details>
 
-## <a name="citation"></a>📎 Citation
-
-If you find this work helpful in your research, please consider citing our paper:
-
-```bibtex
-@article{ddsf2026,
-  title   = {DDSF: Dual-Domain Semantic Filtering for Lightweight Image Super-Resolution on GPUs and Mobile NPUs},
-  author  = {Anonymous Authors},
-  journal = {IEEE Transactions on Consumer Electronics},
-  year    = {2026}
-}
-```
 
 ## License
 
