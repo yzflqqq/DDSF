@@ -1,0 +1,17 @@
+name: DDSF_x3
+
+model:
+  upscale: 3
+  in_chans: 3
+  dim: 64
+  sem_dim: 16
+  freq_dim: 32
+  num_stages: 6
+  num_heads: 4
+  ffn_ratio: 0.75
+  spec_patch: 32
+  num_radial: 6
+  num_angles: 4
+  ls_init: 0.5
+  strip_k: 11
+  upsample_interp: bicubic
